@@ -1,0 +1,26 @@
+name: Actualiser le catalogue
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    paths:
+      - '.github/workflows/catalog.yml'
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Télécharger et vérifier le flux
+        run: |
+          curl --fail --location --retry 3 --max-time 120 'https://feeds.acast.com/public/shows/646cbb0bb160e00011df3980' -o catalog.tmp
+          python -c "import xml.etree.ElementTree as E; r=E.parse('catalog.tmp'); assert len(r.findall('.//item')) > 0"
+          mv catalog.tmp catalog.xml
+      - name: Enregistrer le catalogue
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add catalog.xml
+          if ! git diff --cached --quiet; then git commit -m 'Actualiser les épisodes LEGEND'; git push; fi
