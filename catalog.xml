@@ -23,7 +23,7 @@
 		<acast:showId>646cbb0bb160e00011df3980</acast:showId>
 		<acast:showUrl>legend-1</acast:showUrl>
 		<acast:signature key="EXAMPLE" algorithm="aes-256-cbc"><![CDATA[wbG1Z7+6h9QOi+CR1Dv0uQ==]]></acast:signature>
-		<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmStkiTEE0CNxIPxmLPEYNwOPYEjva3g6uTTuD+shB98DXouQK8jj63xORPpUCF7tmR82YXA5gdesSEH4mug1NUKLh5HxL7hivXxh6KUxsPdmLnbY8Rv9tb/QTPJEOt4TIcazHerNZ/wpUPlF8VA5vUr93kcRCMWCbVb151fSYgpYXpQpL7khPNmRgCTPw5Dzmg==]]></acast:settings>
+		<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmStkiTEE0CNxIPxmLPEYNwOPYEjva3g6uTTuD+shB98DXouQK8jj63xORPpUCF7tmR82YXA5gdesSEH4mug1NUKLh5HxL7hivXxh6KUxsPdmLnbY8Rv9tb/QTPJEOt4TIcazHerNZ/wpUPlF8VA5vUpfSFyEEwAJWIbS0dBciwKG92uwIrMiWa0W/LfOrIDdfA==]]></acast:settings>
         <acast:network id="624c6f935753410012d813a1" slug="romain-lanery-624c6f935753410012d813a1"><![CDATA[Influx]]></acast:network>
 		<itunes:type>episodic</itunes:type>
 			<itunes:image href="https://assets.pippa.io/shows/646cbb0bb160e00011df3980/1781941478916-7422e53b-c5f0-4bf7-b912-832bcebceeb7.jpeg"/>
